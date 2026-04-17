@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">My Admin</h2>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Users</li>
+            <li>Reports</li>
+            <li>Settings</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN SECTION -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="topbar">
+            <h2>Dashboard</h2>
+            <p>Welcome, Admin</p>
+        </header>
+
+        <!-- CARDS -->
+        <section class="cards">
+            <div class="card">
+                <h3>Total Users</h3>
+                <p id="totalUsers">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Users</h3>
+                <p id="activeUsers">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Inactive Users</h3>
+                <p id="inactiveUsers">0</p>
+            </div>
+        </section>
+
+        <!-- SEARCH + TABLE -->
+        <section class="table-section">
+            <div class="table-header">
+                <h3>User List</h3>
+                <input type="text" id="searchBox" placeholder="Search User..." onkeyup="searchUser()">
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="userTable"></tbody>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
